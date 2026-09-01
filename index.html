@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0d0c">
+<meta name="description" content="$COINCHEM — an evidence-first research engine for Solana internet coins. Inspect public market evidence, run structured AI research, compare compounds, and publish observations.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="application-name" content="CoinChem">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="canonical" href="/">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+<meta property="og:image" content="/assets/coinchem-logo.png">
+<meta property="og:image:alt" content="CoinChem mascot logo — The Chemistry of Coins">
+<meta name="twitter:image" content="/assets/coinchem-logo.png">
+<meta name="twitter:image:alt" content="CoinChem mascot logo — The Chemistry of Coins">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="$COINCHEM — The Chemistry of Coins">
+<meta property="og:description" content="Evidence first. Interpretation second. Research public market signals on Solana and publish verifiable observations.">
+<meta property="og:url" content="/">
+<meta property="og:site_name" content="CoinChem">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="$COINCHEM — The Chemistry of Coins">
+<meta name="twitter:description" content="An evidence-first research engine for internet coins.">
+<title>$COINCHEM — The Chemistry of Coins</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#top">Skip to research</a>
+<div id="cursor"></div><div class="grain"></div>
+
+<header class="nav">
+  <a class="brand" href="#top" aria-label="CoinChem home"><img class="brand-logo" src="/assets/coinchem-logo.png" alt="" width="34" height="34"><span>$COINCHEM</span></a>
+  <nav><a href="#thesis">Thesis</a><a href="#elements">Elements</a><a href="#engine">Engine</a><a href="#lab">Lab</a><a href="#v14research">Research</a><a href="#compare">Compare</a><a href="#missions">Missions</a><a href="#coins">Compounds</a><a href="#evidence-board">Evidence</a><a href="#experiment">Launch</a></nav>
+  <div class="nav-cta"><a class="cta-buy buy-cta" href="#experiment">Explore $COINCHEM</a><button class="menu" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-navigation" type="button">☰</button></div>
+</header>
+<div class="ticker"><div class="ticker-track" id="tickerTrack">
+  <span>◉ $COINCHEM — THE CHEMISTRY OF COINS</span><span class="gold">⚠ VERIFY THE OFFICIAL MINT BEFORE TRADING</span><span>EXPERIMENT #001 · SOLANA</span><span>NOT FINANCIAL ADVICE — RESEARCH FRAMEWORK</span><span class="gold">RUN THE REACTION ENGINE ↓</span>
+  <span>◉ $COINCHEM — THE CHEMISTRY OF COINS</span><span class="gold">⚠ VERIFY THE OFFICIAL MINT BEFORE TRADING</span><span>EXPERIMENT #001 · SOLANA</span><span>NOT FINANCIAL ADVICE — RESEARCH FRAMEWORK</span><span class="gold">RUN THE REACTION ENGINE ↓</span>
+</div></div>
+
+<main id="top" tabindex="-1" role="main">
+<section class="hero">
+  <canvas id="particles"></canvas>
+  <div class="hero-content">
+    <div class="eyebrow"><i></i> RESEARCH EXPERIMENT / 001 / SOLANA</div>
+    <h1>The Chemistry<br><em>of Coins.</em></h1>
+    <p class="lead">The research engine for internet coins. Put in a Solana mint, inspect public evidence, test the narrative, and publish a reaction others can verify.</p>
+    <div class="actions"><a class="btn gold" href="#v14research">Analyze a coin <b>↗</b></a><a class="btn solid" href="#engine" id="heroDemo">Try a 10-second demo <b>↓</b></a><a class="btn line" href="#thesis">Why CoinChem <b>↗</b></a></div>
+    <div class="hero-proof hero-proof-v16"><span><b>01</b> MINT → EVIDENCE</span><span><b>02</b> REACT → INTERPRET</span><span><b>03</b> PUBLISH → SHARE</span></div>
+    <div class="hero-quick">
+      <div class="hero-quick-head"><span>COINCHEM IN 10 SECONDS</span><b>NO WALLET REQUIRED</b></div>
+      <div class="hero-quick-grid">
+        <button type="button" data-quick="research"><span>⚗</span><strong>Analyze a coin</strong><small>Public market + on-chain snapshot</small></button>
+        <button type="button" data-quick="compare"><span>⇄</span><strong>Compare two</strong><small>Put two compounds side by side</small></button>
+        <button type="button" data-quick="share"><span>↗</span><strong>Share a reaction</strong><small>Turn an observation into an artifact</small></button>
+      </div>
+    </div>
+    <div class="launch-proof"><span><i></i> PUBLIC EVIDENCE</span><span><i></i> NO WALLET REQUIRED</span><span><i></i> SHAREABLE RESEARCH</span></div>
+    <div class="status-row"><span>COMPOUND <b>$COINCHEM</b></span><span>STATUS <b class="green">EXPERIMENTAL</b></span><span>MODEL <b>v1.1</b></span></div>
+    <div class="hero-orbit" aria-hidden="true">
+      <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+      <div class="orbit-core"><span>CHEM</span><small>REACTION / 001</small></div>
+      <span class="orbit-node node-i">I</span><span class="orbit-node node-n">N</span><span class="orbit-node node-m">M</span><span class="orbit-node node-r">R</span>
+      <div class="orbit-caption">IDENTITY · NARRATIVE · MEME · REFLEXIVITY</div>
+    </div>
+  </div>
+  <div class="scroll">SCROLL TO ENTER THE LAB <span>↓</span></div>
+</section>
+
+<section class="mission-strip" aria-label="How CoinChem works">
+  <div><small>THE LOOP</small><strong>Observe → react → document</strong></div>
+  <a href="#engine">Start with a hypothesis <span>↗</span></a>
+</section>
+
+<section class="manifesto reveal">
+  <div class="label">00 / THE PREMISE</div>
+  <div>
+    <h2>A coin is a <em>compound.</em><br>Its success is a <em>reaction.</em></h2>
+    <p>We don't start with “will it pump?” We start with a systems question: <strong>what combination of variables creates a network capable of sustaining its own information flow?</strong></p>
+  </div>
+</section>
+
+
+<section id="self-reaction" class="section self-reaction reveal">
+  <div class="self-reaction-shell">
+    <div class="self-reaction-copy">
+      <div class="label">SELF-REACTION / THE LAB'S SPECIMEN</div>
+      <h2>Put <em>$COINCHEM</em><br>in the reactor.</h2>
+      <p>CoinChem uses the same evidence workflow on its own token. No special score. No guaranteed outcome. Just the public evidence available at analysis time.</p>
+      <div class="self-reaction-actions">
+        <button class="btn gold" id="runSelfReaction" type="button">RUN SELF-REACTION ↗</button>
+        <a class="btn line" href="#v14research">INSPECT THE ENGINE ↓</a>
+      </div>
+      <div class="self-reaction-note" id="selfReactionStatus">SELF-TEST READY · ENTER THE OFFICIAL $COINCHEM MINT WHEN PROMPTED.</div>
+    </div>
+    <div class="self-reaction-specimen">
+      <div class="specimen-top"><span>COINCHEM LAB</span><b>SPECIMEN / 001</b></div>
+      <div class="specimen-orbit mascot-specimen"><span class="orbit-ring"></span><img src="/assets/coinchem-logo.png" alt="CoinChem mascot" loading="lazy"><small>SELF<br>TEST</small></div>
+      <div class="specimen-meta"><span>METHOD <b>PUBLIC EVIDENCE</b></span><span>OUTPUT <b>RESEARCH OBJECT</b></span><span>CLAIM <b>NO PRICE PREDICTION</b></span></div>
+    </div>
+  </div>
+</section>
+
+<section id="thesis" class="section reveal">
+  <div class="label">01 / THE THESIS</div>
+  <div class="two">
+    <div><h2>Winning is<br><em>interaction.</em></h2><p>A memorable ticker is only an input. The compound becomes powerful when identity improves narrative compression, narrative improves transmission, transmission expands the network, network activity increases visibility, and visibility creates new information.</p><p>The model is a research framework—not a price prediction and not a guarantee of returns.</p></div>
+    <div class="equation">
+      <div class="eq-title">COMPOUND PERFORMANCE FUNCTION</div>
+      <div class="formula">𝓦(t) = <span class="num">[ I · N<sup>α</sup> · D<sup>β</sup> · C<sup>γ</sup> · L<sup>δ</sup> · M<sup>ε</sup> · T ] · e<sup>kR</sup></span><span class="bar"></span><span class="den">F + E + H</span></div>
+      <div class="defs">
+        <span><b>I</b> Identity</span><span><b>N</b> Narrative</span><span><b>D</b> Distribution</span><span><b>C</b> Community</span><span><b>L</b> Liquidity</span><span><b>M</b> Meme propagation</span><span><b>T</b> Timing</span><span><b>R</b> Reflexivity</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="elements" class="section dark reveal">
+  <div class="label">02 / PERIODIC TABLE</div>
+  <div class="section-head"><h2>Build the<br><em>compound.</em></h2><p>Each element is an independent input. The objective is not maximum hype—it is coherent interaction.</p></div>
+  <div class="periodic">
+    <article data-el="I"><small>01</small><strong>I</strong><b>IDENTITY</b><p>Recognition, symbolism, memorability.</p></article>
+    <article data-el="N"><small>02</small><strong>N</strong><b>NARRATIVE</b><p>A repeatable idea with low semantic loss.</p></article>
+    <article data-el="D"><small>03</small><strong>D</strong><b>DISTRIBUTION</b><p>Independent pathways for information diffusion.</p></article>
+    <article data-el="C"><small>04</small><strong>C</strong><b>COMMUNITY</b><p>Participation, retention and network density.</p></article>
+    <article data-el="L"><small>05</small><strong>L</strong><b>LIQUIDITY</b><p>Depth, spread and resilience under flow.</p></article>
+    <article data-el="M"><small>06</small><strong>M</strong><b>MEMES</b><p>Cultural information that can reproduce and mutate.</p></article>
+    <article data-el="T"><small>07</small><strong>T</strong><b>TIMING</b><p>Market regime and attention-cycle alignment.</p></article>
+    <article data-el="H" class="negative"><small>08</small><strong>H</strong><b>ENTROPY</b><p>Narrative fragmentation and attention decay.</p></article>
+  </div>
+</section>
+
+<section id="engine" class="section engine reveal">
+  <div class="label">03 / REACTION ENGINE</div>
+  <div class="engine-grid">
+    <div><h2>Run the<br><em>hypothesis.</em></h2><p>Run a model by hand, analyze a coin pitch with Gemini, or compare live market observations. The goal is a repeatable research instrument—not a trading signal. This is a model for reasoning, not a trading signal.</p><div class="reaction-legend"><b>THE MASCOT REACTS TO THE SCORE</b><span>0–29 UNSTABLE</span><span>30–49 WEAK</span><span>50–69 INVESTIGATING</span><span>70–84 STRONG</span><span>85–100 PEAK</span></div><div class="equation-mini">W = (I × N<sup>α</sup> × D<sup>β</sup> × C<sup>γ</sup> × L<sup>δ</sup> × M<sup>ε</sup> × T) × e<sup>kR</sup> ÷ (F + E + H)</div></div>
+    <div class="calculator">
+      <div class="calc-top" id="calcTop"><span>LIVE SIMULATION</span><b id="scoreText">COMPOUND SCORE 0.0</b></div>
+      <div class="mode-tabs">
+        <button class="tab active" data-mode="manual" type="button">MANUAL SLIDERS</button>
+        <button class="tab" data-mode="analyze" type="button">ANALYZE A PITCH</button>
+      </div>
+      <div id="manualMode">
+        <div id="sliders"></div>
+        <div class="score score-with-mascot"><div class="mascot-score"><img id="scoreMascot" src="/assets/mascot-unstable.png" alt="CoinChem reaction mascot" loading="lazy"><span id="mascotState">UNSTABLE</span></div><div class="ring" id="scoreRing"><div class="ring-fill"></div><div class="ring-hole"><span id="score">0</span><small>/100</small></div></div><div><b id="state">UNSTABLE</b><p id="stateDesc">Very low reaction. Evidence is weak or conflicting.</p></div></div>
+      </div>
+      <div id="analyzeMode" style="display:none">
+        <p class="pitch-intro">Paste the reasoning behind a coin — yours or one you're sizing up. Gemini reads the text for the same eight elements above, plus friction, extraction and entropy, then the identical formula turns that reading into a score. It grades how the pitch is argued, not the project itself.</p>
+        <div class="pitch-form">
+          <input id="pitchCoin" placeholder="Coin name or ticker (optional)">
+          <textarea id="pitchText" rows="5" placeholder="What is it, why would it catch on, what backs it — distribution plan, liquidity/lock details, community, timing, the mechanism that keeps people engaged…"></textarea>
+          <small class="pitch-hint">Longer pitches are trimmed to ~600 words before scoring.</small>
+          <button id="runPitch" type="button">RUN ANALYSIS ⚗</button>
+        </div>
+        <div id="pitchInsufficient" class="insufficient" style="display:none">Not enough to go on yet — add a bit more about what backs the coin (mechanism, distribution, community, timing) and run it again.</div>
+        <div id="pitchResult" style="display:none">
+          <div class="score score-with-mascot"><div class="mascot-score"><img id="pitchMascot" src="/assets/mascot-unstable.png" alt="CoinChem reaction mascot" loading="lazy"><span id="pitchMascotState">UNSTABLE</span></div><div class="ring" id="pitchRing"><div class="ring-fill"></div><div class="ring-hole"><span id="pScore">0</span><small>/100</small></div></div><div><b id="pState">—</b><p id="pStateDesc"></p></div></div>
+          <div class="element-bars" id="elementBars"></div>
+          <div class="defs" style="margin-bottom:16px"><span><b>F</b> Friction</span><span><b>E</b> Extraction</span><span><b>H</b> Entropy</span></div>
+          <div class="signals" id="pitchSignals"></div>
+          <p class="pitch-disclaimer">⚠ This reads how the pitch is <em>written</em> — it can't verify a real liquidity lock, an audit, or an actual team behind any coin, including this one. A well-written pitch for a bad project can still score high. Treat the result as a narrative-clarity mirror, not due diligence, and never as financial advice.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reaction-stage reveal">
+  <div class="stage-label">REFLEXIVITY / AUTOCATALYTIC LOOP</div>
+  <div class="molecule" id="molecule">
+    <div class="core">R<small>REFLEXIVITY</small></div>
+    <div class="mol-node mn1">N</div><div class="mol-node mn2">D</div><div class="mol-node mn3">C</div><div class="mol-node mn4">L</div><div class="mol-node mn5">M</div>
+    <svg viewBox="0 0 900 520" preserveAspectRatio="none">
+      <path d="M450 260 C280 60 130 140 130 260 C130 400 300 460 450 260" />
+      <path d="M450 260 C620 60 770 140 770 260 C770 400 600 460 450 260" />
+      <path d="M180 110 C420 10 680 10 720 110" />
+    </svg>
+  </div>
+  <div class="loop-text"><span>NARRATIVE</span> → <span>DISTRIBUTION</span> → <span>PARTICIPATION</span> → <span>VISIBILITY</span> → <span>NEW INFORMATION</span> → <span>NARRATIVE</span></div>
+</section>
+
+<section class="section map reveal">
+  <div class="label">04 / RESEARCH MAP</div>
+  <h2>From elements<br>to <em>evidence.</em></h2>
+  <div class="map-card"><img src="assets/research-map.png" alt="CHEMISTRY research framework"></div>
+</section>
+
+<section id="lab" class="section dark lab reveal">
+  <div class="label">05 / THE LAB</div>
+  <div class="section-head"><h2>Measure the<br><em>reaction.</em></h2><p>Paste the official Solana mint address below. The dashboard will attempt to read public market data; until launch, the interface remains in research mode.</p></div>
+  <div class="address-bar"><input id="mint" placeholder="Paste official $COINCHEM mint address"><button id="load">LOAD MARKET DATA</button></div>
+  <div id="dataNotice" class="notice">RESEARCH MODE — no token address loaded.</div>
+  <div class="metrics"><div><small>PRICE</small><strong id="price">—</strong><span>USD</span></div><div><small>LIQUIDITY</small><strong id="liq">—</strong><span>USD</span></div><div><small>24H VOLUME</small><strong id="vol">—</strong><span>USD</span></div><div><small>24H CHANGE</small><strong id="chg">—</strong><span>percent</span></div></div>
+  <div class="history-actions"><button id="saveObservation" type="button">SAVE OBSERVATION</button><span id="historyNotice">Local research log · nothing is uploaded.</span></div><div class="data-grid"><div class="data-card"><div class="card-head"><span>OBSERVATION WINDOW</span><b id="chartLabel">MARKET FEED</b></div><div class="chart" id="chartWrap"><div class="gridlines"></div><canvas id="chart"></canvas></div></div><div class="data-card"><div class="card-head"><span>COMPOUND NOTES</span><b>FIELD LOG</b></div><ul class="fieldlog" id="fieldlog"><li>Awaiting contract address.</li><li>Verify the mint before interacting.</li><li>Research metrics are descriptive, not predictive.</li></ul></div></div>
+<div class="history-panel"><div class="card-head"><span>REACTION HISTORY</span><b id="historyCount">0 OBSERVATIONS</b></div><div id="historyList" class="history-list"><span>No observations saved yet.</span></div></div>
+</section>
+
+
+<section id="compare" class="section compare reveal">
+  <div class="label">06 / COMPARE COMPOUNDS</div>
+  <div class="section-head"><h2>Two coins.<br><em>One reaction.</em></h2><p>Compare public market observations side-by-side. Paste two Solana mint addresses; the tool reads the strongest indexed pair for each token.</p></div>
+  <div class="compare-form">
+    <input id="compareA" placeholder="Token A · Solana mint address">
+    <input id="compareB" placeholder="Token B · Solana mint address">
+    <button id="compareRun" type="button">RUN COMPARISON ⚗</button>
+  </div>
+  <div id="compareNotice" class="notice">RESEARCH MODE — enter two mint addresses.</div>
+  <div class="compare-grid">
+    <article class="compare-card"><span class="compare-symbol" id="cmpSymbolA">TOKEN A</span><strong id="cmpScoreA">—</strong><div class="compare-stats"><span>PRICE <b id="cmpPriceA">—</b></span><span>LIQUIDITY <b id="cmpLiqA">—</b></span><span>24H VOLUME <b id="cmpVolA">—</b></span><span>24H CHANGE <b id="cmpChgA">—</b></span></div></article>
+    <div class="vs">VS</div>
+    <article class="compare-card"><span class="compare-symbol" id="cmpSymbolB">TOKEN B</span><strong id="cmpScoreB">—</strong><div class="compare-stats"><span>PRICE <b id="cmpPriceB">—</b></span><span>LIQUIDITY <b id="cmpLiqB">—</b></span><span>24H VOLUME <b id="cmpVolB">—</b></span><span>24H CHANGE <b id="cmpChgB">—</b></span></div></article>
+  </div>
+  <div class="compare-result" id="compareResult">No comparison run yet.</div>
+</section>
+
+<section id="missions" class="section mission-lab reveal">
+  <div class="label">06.5 / CULTURE LAB</div>
+  <div class="section-head">
+    <h2>Make the<br><em>reaction visible.</em></h2>
+    <p>CoinChem is a research instrument, but research becomes culture when people can test, compare, publish, and pass the result around.</p>
+  </div>
+
+  <div class="mission-progress" aria-label="Experiment progress">
+    <div class="mission-progress-top"><span>FIELD PROGRESS</span><b id="missionProgressText">0 / 8 COMPLETE</b></div>
+    <div class="mission-progress-track"><i id="missionProgressBar"></i></div>
+  </div>
+
+  <div class="mission-grid">
+    <article class="mission-card active" data-mission="thesis">
+      <span class="mission-no">MISSION 001</span><strong>Compress the thesis</strong>
+      <p>Explain CoinChem in one sentence. If someone can't repeat it, the narrative still has friction.</p>
+      <button type="button" class="mission-btn" data-action="thesis">MARK COMPLETE</button>
+    </article>
+
+    <article class="mission-card" data-mission="element">
+      <span class="mission-no">MISSION 002</span><strong>Find the weak element</strong>
+      <p>Open the periodic table and identify the single variable you would improve first.</p>
+      <button type="button" class="mission-btn" data-action="element">OPEN ELEMENTS ↗</button>
+    </article>
+
+    <article class="mission-card" data-mission="receipt">
+      <span class="mission-no">MISSION 003</span><strong>Print the reaction</strong>
+      <p>Run the engine, generate a reaction receipt, and turn the score into a compact research artifact.</p>
+      <button type="button" class="mission-btn" data-action="receipt">GENERATE RECEIPT</button>
+    </article>
+
+    <article class="mission-card" data-mission="compare">
+      <span class="mission-no">MISSION 004</span><strong>Cross-react two compounds</strong>
+      <p>Place two public market observations side by side and identify the meaningful difference.</p>
+      <button type="button" class="mission-btn" data-action="compare">RUN COMPARISON ↗</button>
+    </article>
+
+    <article class="mission-card" data-mission="gap">
+      <span class="mission-no">MISSION 005</span><strong>Find the evidence gap</strong>
+      <p>Read a published observation and identify one claim that still needs independent verification.</p>
+      <button type="button" class="mission-btn" data-action="gap">OPEN EVIDENCE BOARD ↗</button>
+    </article>
+
+    <article class="mission-card" data-mission="publish">
+      <span class="mission-no">MISSION 006</span><strong>Publish an observation</strong>
+      <p>Turn one completed experiment into a public research object and put it on the Evidence Board.</p>
+      <button type="button" class="mission-btn" data-action="publish">GO TO PUBLICATION ↗</button>
+    </article>
+
+    <article class="mission-card" data-mission="stress">
+      <span class="mission-no">MISSION 007</span><strong>Stress test the model</strong>
+      <p>Use the manual engine to create a deliberately weak compound. Watch the mascot move into an unstable state.</p>
+      <button type="button" class="mission-btn" data-action="stress">OPEN REACTION ENGINE ↗</button>
+    </article>
+
+    <article class="mission-card" data-mission="share">
+      <span class="mission-no">MISSION 008</span><strong>Share the reaction</strong>
+      <p>Generate a receipt and pass the observation to someone else. The artifact is the social layer.</p>
+      <button type="button" class="mission-btn" data-action="share">SHARE RECEIPT ↗</button>
+    </article>
+  </div>
+
+  <div class="mission-tip"><span>FIELD RULE</span><b>Never confuse a reaction score with a price prediction.</b><small>The mission system measures interaction with the research framework, not investment performance.</small></div>
+
+  <div class="receipt" id="reactionReceipt" aria-live="polite">
+    <div class="receipt-top"><span>COINCHEM / FIELD RECEIPT</span><b id="receiptStamp">EXPERIMENT #001</b></div>
+    <div class="receipt-main">
+      <div><small>CURRENT COMPOUND</small><strong id="receiptName">$COINCHEM</strong></div>
+      <div><small>REACTION STATE</small><strong id="receiptState">INERT</strong></div>
+      <div><small>MODEL SCORE</small><strong id="receiptScore">0/100</strong></div>
+    </div>
+    <div class="receipt-line"><span>OBSERVATION</span><b id="receiptText">Run the Reaction Engine to create your first field receipt.</b></div>
+    <div class="receipt-actions">
+      <button type="button" class="btn solid receipt-copy" id="copyReceipt">COPY RECEIPT</button>
+      <button type="button" class="btn line" id="shareReceipt">SHARE RECEIPT ↗</button>
+      <button type="button" class="btn line" id="saveReceipt">SAVE IMAGE ↓</button>
+    </div>
+    <div class="share-row" aria-label="Share reaction receipt">
+      <span>PASS IT ON</span>
+      <a id="shareX" href="#" target="_blank" rel="noopener">X ↗</a>
+      <a id="shareTelegram" href="#" target="_blank" rel="noopener">TELEGRAM ↗</a>
+    </div>
+  </div>
+  <div class="receipt-preview" id="receiptPreview" aria-hidden="true">
+    <canvas id="receiptCanvas" width="1200" height="1500"></canvas>
+  </div>
+</section>
+
+<section class="section social reveal">
+  <div class="label">07 / THE PUBLICATION</div>
+  <div class="social-grid">
+    <div><h2>Publish the<br><em>experiment.</em></h2><p>The project should document what it observes instead of promising what the market will do.</p><div class="social-actions"><a class="btn solid" id="xlink" href="#" target="_blank">Follow on X ↗</a><a class="btn line" href="#lab">View the lab ↓</a></div></div>
+    <div class="posts">
+      <article><small>FIELD NOTE / 001</small><b>What makes a meme reproducible?</b><p>Research question: can narrative compression be measured through independent reproduction?</p></article>
+      <article><small>FIELD NOTE / 002</small><b>When does a network become reflexive?</b><p>Observation: feedback becomes relevant when output begins to alter the probability of future input.</p></article>
+      <article><small>FIELD NOTE / 003</small><b>Liquidity is a medium, not a narrative.</b><p>Market depth affects how information becomes price movement, but does not create cultural meaning by itself.</p></article>
+    </div>
+  </div>
+</section>
+
+
+<section id="coins" class="section coin-catalog reveal">
+  <div class="label">08 / PUBLIC COIN CATALOG</div>
+  <div class="section-head">
+    <h2>Published<br><em>compounds.</em></h2>
+    <p>Coins added through the CoinChem Lab are stored centrally, so the same published observations appear on every phone and computer.</p>
+  </div>
+  <div id="featuredCoin" class="featured-coin">
+    <div class="featured-copy">
+      <span class="coin-kicker">FEATURED COMPOUND</span>
+      <h3 id="featuredName">Loading…</h3>
+      <p id="featuredDescription">Loading the latest published compound.</p>
+      <div class="coin-meta">
+        <span id="featuredSymbol">—</span>
+        <code id="featuredMint">—</code>
+      </div>
+      <div class="coin-actions">
+        <a id="featuredSite" class="btn solid" href="#" target="_blank" rel="noopener">Website ↗</a>
+        <a id="featuredTrade" class="btn line" href="#" target="_blank" rel="noopener">View market ↗</a>
+      </div>
+    </div>
+    <div class="featured-art" id="featuredArt"><span>◉</span></div>
+  </div>
+  <div id="coinCatalog" class="coin-grid">
+    <div class="catalog-loading">LOADING PUBLISHED COMPOUNDS…</div>
+  </div>
+  <div id="catalogNotice" class="notice">PUBLIC DATABASE · synced across devices</div>
+</section>
+
+<section id="evidence-board" class="section evidence-board reveal">
+  <div class="label">08.5 / EVIDENCE BOARD</div>
+  <div class="section-head"><h2>What the lab is<br><em>observing.</em></h2><p>A public stream of recent CoinChem research reports. These are observations and evidence trails—not a ranking of what will perform best.</p></div>
+  <div class="board-controls">
+    <span id="boardStatus">LOADING PUBLIC OBSERVATIONS…</span>
+    <a class="btn line" href="#v14research">RUN YOUR OWN ↗</a>
+  </div>
+  <div id="evidenceBoard" class="evidence-board-grid">
+    <div class="board-empty">Connecting to the public research layer…</div>
+  </div>
+</section>
+
+<section id="experiment" class="section launch reveal">
+  <div class="launch-card">
+    <div><div class="label">09 / EXPERIMENT #001</div><h2>Meet the<br><em>compound.</em></h2><p>$COINCHEM is the first live test of the framework. The objective is to put the model into the real world and publish the observations.</p></div>
+    <div class="launch-panel"><span>OFFICIAL MINT</span><code id="contract">ADD CONTRACT ADDRESS</code><button onclick="copyMint()">COPY ADDRESS</button><a id="trade" href="#" target="_blank" class="trade">TRADE / VIEW ↗</a></div>
+  </div>
+  <div class="notice warning"><b>⚠ EXPERIMENTAL ASSET</b><span>This is not financial advice and no outcome is guaranteed. Verify the official mint and links. Do not represent hypothetical model scores as expected returns.</span></div>
+</section>
+
+<section id="v14research" class="v14">
+  <div class="v14-head">
+    <div>
+      <div class="v14-kicker">06 / VERIFIED RESEARCH OBJECT</div>
+      <h2>One mint.<br><em>One evidence record.</em></h2>
+      <p>Build a research snapshot from public on-chain and indexed market data, then ask Gemini to interpret the evidence without turning the result into a price prediction.</p>
+    </div>
+    <div class="v14-badge"><span></span> LIVE DATA + AI</div>
+  </div>
+
+  <div class="v14-grid">
+    <div class="v14-card">
+      <div class="v14-label">CONTRACT / MINT</div>
+      <div class="v14-input">
+        <input id="v14-mint" placeholder="Solana mint address">
+        <button id="v14-load">BUILD SNAPSHOT</button>
+      </div>
+      <div id="v14-status" class="v14-status">Waiting for a mint address.</div>
+      <div class="v14-facts">
+        <div><small>TOKEN</small><b id="v14-token">—</b></div>
+        <div><small>SUPPLY</small><b id="v14-supply">—</b></div>
+        <div><small>LIQUIDITY</small><b id="v14-liq">—</b></div>
+        <div><small>24H VOLUME</small><b id="v14-vol">—</b></div>
+        <div><small>24H CHANGE</small><b id="v14-change">—</b></div>
+        <div><small>PAIR AGE</small><b id="v14-age">—</b></div>
+      </div>
+      <div class="v14-source">SOURCE TRACE: <span id="v14-sources">—</span></div>
+    </div>
+
+    <div class="v14-card v14-ai-card">
+      <div class="v14-label">GEMINI RESEARCH LAYER</div>
+      <div class="v14-ai-row"><span>STRUCTURED OUTPUT</span><b>JSON-SCHEMA</b></div>
+      <button id="v14-analyze" class="v14-ai-btn">RUN EVIDENCE ANALYSIS ↗</button>
+      <div id="v14-analysis" class="v14-analysis">Build a snapshot first. The production endpoint should keep the Gemini key server-side.</div>
+    </div>
+  </div>
+
+  <div class="v14-report">
+    <div class="v14-report-head">
+      <div><div class="v14-label">RESEARCH REPORT</div><h3 id="v14-report-title">No observation published.</h3></div>
+      <div id="v14-report-id" class="v14-report-id">CC-—</div>
+    </div>
+    <div class="v14-report-grid">
+      <article><small>CONFIDENCE</small><strong id="v14-confidence">—</strong><p>Confidence in the evidence-backed interpretation, not future performance.</p></article>
+      <article><small>DOMINANT SIGNAL</small><strong id="v14-dominant">—</strong><p>The strongest observed element in the supplied evidence.</p></article>
+      <article><small>LIMITING SIGNAL</small><strong id="v14-limiting">—</strong><p>The clearest constraint or evidence gap.</p></article>
+      <article><small>EVIDENCE GAPS</small><strong id="v14-gaps">—</strong><p>Items that should be verified before drawing conclusions.</p></article>
+    </div>
+    <div class="v14-report-copy" id="v14-summary">Run the analysis to create a structured research observation.</div>
+    <div class="v14-questions"><b>RESEARCH QUESTIONS</b><ul id="v14-questions-list"><li>—</li></ul></div>
+    <div class="v14-report-actions">
+      <button id="v14-copy">COPY REPORT</button>
+      <button id="v14-save">PUBLISH SHAREABLE REPORT</button>
+      <button id="v14-share-card" type="button" style="display:none">SHARE RESEARCH CARD ↗</button>
+      <button id="v14-copy-link" type="button" style="display:none">COPY PUBLIC LINK</button>
+      <a id="v14-share-link" href="#" target="_blank" rel="noopener" style="display:none">OPEN PUBLIC REPORT ↗</a>
+      <a id="v14-share-x" href="#" target="_blank" rel="noopener" style="display:none">POST TO X ↗</a>
+    </div>
+  </div>
+  <div class="v14-share-preview" aria-hidden="true"><canvas id="v14-share-canvas" width="1200" height="1000"></canvas></div>
+  <p class="v14-disclaimer">CoinChem does not verify every claim, predict price, or certify a project. Public market data is time-sensitive and can be incomplete. Treat this as a research instrument and verify important facts independently.</p>
+</section>
+
+<style>
+.v14{max-width:1200px;margin:80px auto;padding:0 20px;color:inherit}.v14-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:28px}.v14-kicker,.v14-label{font:800 9px monospace;letter-spacing:.18em;opacity:.42}.v14 h2{font-size:clamp(35px,5vw,60px);line-height:.92;letter-spacing:-.055em;margin:10px 0}.v14 h2 em{font-style:normal;opacity:.42}.v14-head p{max-width:700px;opacity:.48;line-height:1.5;font-size:12px}.v14-badge{font:900 9px monospace;letter-spacing:.13em;white-space:nowrap}.v14-badge span{display:inline-block;width:7px;height:7px;border-radius:50%;background:#72efbd;box-shadow:0 0 16px #72efbd;margin-right:7px}.v14-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:10px}.v14-card,.v14-report{border:1px solid rgba(255,255,255,.1);border-radius:18px;background:rgba(255,255,255,.025);padding:20px}.v14-input{display:flex;gap:8px;margin-top:10px}.v14-input input{flex:1;min-width:0;background:rgba(0,0,0,.2);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:12px;color:inherit;font:10px monospace;outline:none}.v14-input button,.v14-ai-btn,.v14-report-actions button,.v14-report-actions a{border:1px solid rgba(114,239,189,.25);background:rgba(114,239,189,.08);color:#72efbd;border-radius:999px;padding:11px 14px;font:900 8px monospace;letter-spacing:.08em;cursor:pointer;text-decoration:none}.v14-status{font:9px monospace;opacity:.38;margin:11px 0}.v14-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.v14-facts div{padding:11px;border:1px solid rgba(255,255,255,.07);border-radius:10px}.v14-facts small,.v14-report-grid small{display:block;font:800 7px monospace;letter-spacing:.12em;opacity:.35;margin-bottom:6px}.v14-facts b{font:900 10px monospace}.v14-source{font:8px monospace;opacity:.3;margin-top:11px}.v14-source span{color:#72efbd}.v14-ai-row{display:flex;justify-content:space-between;margin:10px 0 15px;font:800 8px monospace;opacity:.4}.v14-ai-row b{color:#72efbd;opacity:.9}.v14-ai-btn{width:100%;margin-bottom:12px}.v14-analysis{min-height:110px;padding:12px;border-radius:11px;background:rgba(0,0,0,.18);font-size:10px;line-height:1.55;opacity:.58}.v14-report{margin-top:10px}.v14-report-head{display:flex;justify-content:space-between;gap:20px;align-items:end}.v14-report h3{font-size:22px;margin:8px 0 0;letter-spacing:-.03em}.v14-report-id{font:900 9px monospace;color:#72efbd}.v14-report-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:18px}.v14-report-grid article{padding:14px;border:1px solid rgba(255,255,255,.07);border-radius:12px}.v14-report-grid strong{display:block;font-size:13px;margin-bottom:6px}.v14-report-grid p{font-size:9px;line-height:1.4;opacity:.35;margin:0}.v14-report-copy{margin-top:10px;padding:16px;border-left:2px solid #72efbd;background:rgba(114,239,189,.035);font-size:11px;line-height:1.55}.v14-questions{margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.08);font-size:9px;line-height:1.5;opacity:.6}.v14-questions b{font:800 8px monospace;letter-spacing:.12em}.v14-report-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:15px}.v14-disclaimer{font-size:8px;opacity:.25;line-height:1.5;margin:10px 2px}.v14.busy .v14-ai-btn{opacity:.5;pointer-events:none}
+@media(max-width:800px){.v14-head{display:block}.v14-badge{margin-top:15px}.v14-grid{grid-template-columns:1fr}.v14-report-grid{grid-template-columns:1fr 1fr}}@media(max-width:520px){.v14{padding:0 10px}.v14-input{display:block}.v14-input button{width:100%;margin-top:7px}.v14-facts{grid-template-columns:1fr 1fr}.v14-report-grid{grid-template-columns:1fr}.v14-report-head{display:block}}
+</style>
+
+
+<style>
+/* V16 conversion + share layer */
+.hero-proof-v16 span{padding:7px 10px;border:1px solid rgba(255,255,255,.09);border-radius:999px}
+.hero-quick{margin-top:28px;max-width:760px;border:1px solid rgba(255,255,255,.12);background:rgba(7,10,8,.52);backdrop-filter:blur(12px);padding:14px}
+.hero-quick-head{display:flex;justify-content:space-between;gap:15px;font:800 8px "DM Mono",monospace;letter-spacing:.12em;color:#858d83;margin-bottom:9px}
+.hero-quick-head b{color:var(--green);font-weight:500}
+.hero-quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.hero-quick-grid button{appearance:none;text-align:left;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.035);color:#eee;padding:13px;cursor:pointer;transition:.2s}
+.hero-quick-grid button:hover{border-color:var(--green);transform:translateY(-2px);background:rgba(138,181,142,.08)}
+.hero-quick-grid span{display:block;color:var(--green);font-size:17px;margin-bottom:9px}
+.hero-quick-grid strong{display:block;font:800 10px Inter,sans-serif}
+.hero-quick-grid small{display:block;color:#7f877d;font:8px "DM Mono",monospace;line-height:1.45;margin-top:5px}
+.evidence-board{background:#101310;color:#eee}
+.evidence-board .section-head p{color:#8e958c}
+.board-controls{display:flex;justify-content:space-between;align-items:center;gap:20px;margin:-15px 0 16px;font:800 8px "DM Mono",monospace;letter-spacing:.1em;color:#687067}
+.board-controls .btn{font-size:8px}
+.evidence-board-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.board-empty{grid-column:1/-1;padding:30px;border:1px dashed #303730;color:#727970;font:9px "DM Mono",monospace;text-align:center}
+.evidence-card{border:1px solid #2c322c;background:linear-gradient(145deg,rgba(255,255,255,.04),rgba(255,255,255,.015));padding:17px;min-height:210px;display:flex;flex-direction:column}
+.evidence-card-top{display:flex;justify-content:space-between;gap:12px;font:8px "DM Mono",monospace;color:#70786f}
+.evidence-card-top b{color:#72efbd}
+.evidence-card h3{font:600 25px "Playfair Display",serif;margin:22px 0 8px;letter-spacing:-.03em}
+.evidence-card .mint{font:8px "DM Mono",monospace;color:#6e766d}
+.evidence-card .evidence-summary{font-size:10px;line-height:1.55;color:#a0a69e;margin:14px 0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.evidence-card-meta{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto}
+.evidence-chip{border:1px solid #303730;border-radius:999px;padding:6px 8px;font:800 7px "DM Mono",monospace;color:#aab0a7}
+.evidence-chip strong{color:#72efbd}
+.evidence-card a{margin-top:12px;color:#d7b273;text-decoration:none;font:800 8px "DM Mono",monospace;letter-spacing:.08em}
+.v14-share-preview{position:absolute;left:-99999px;top:-99999px;width:1px;height:1px;overflow:hidden}
+.v14-report-actions button,.v14-report-actions a{font-size:8px}
+@media(max-width:800px){
+ .hero-quick-grid{grid-template-columns:1fr}
+ .evidence-board-grid{grid-template-columns:1fr}
+ .board-controls{display:block}.board-controls .btn{margin-top:10px}
+}
+</style>
+
+<script>
+(function(){
+  const $=id=>document.getElementById(id), state={snapshot:null,analysis:null};
+  const set=(id,v)=>{const e=$(id);if(e)e.textContent=v==null||v===''?'—':v};
+  const short=m=>m?m.slice(0,6)+'…'+m.slice(-5):'—';
+  const mintOK=m=>/^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(m);
+  const compact=n=>n==null?'—':n>=1e9?'$'+(n/1e9).toFixed(2)+'B':n>=1e6?'$'+(n/1e6).toFixed(2)+'M':n>=1e3?'$'+(n/1e3).toFixed(1)+'K':'$'+Number(n).toFixed(0);
+  $('v14-load').onclick=async()=>{
+    const mint=$('v14-mint').value.trim(); if(!mintOK(mint)){set('v14-status','Enter a valid-looking Solana mint address.');return}
+    document.querySelector('.v14').classList.add('busy');set('v14-status','BUILDING PUBLIC DATA SNAPSHOT…');
+    try{
+      const r=await fetch('/api/research',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({action:'snapshot',mint})});
+      const d=await r.json(); if(!r.ok)throw new Error(d.error||'Snapshot failed');
+      state.snapshot=d.snapshot; set('v14-status','SNAPSHOT READY · '+new Date(d.snapshot.fetchedAt).toLocaleString());
+      set('v14-token',(d.snapshot.symbol||d.snapshot.name||short(mint)));set('v14-supply',d.snapshot.supply||'—');
+      set('v14-liq',compact(d.snapshot.liquidityUsd));set('v14-vol',compact(d.snapshot.volume24hUsd));
+      set('v14-change',d.snapshot.priceChange24hPct==null?'—':(d.snapshot.priceChange24hPct>=0?'+':'')+Number(d.snapshot.priceChange24hPct).toFixed(2)+'%');
+      set('v14-age',d.snapshot.pairAgeDays==null?'—':d.snapshot.pairAgeDays+'d');set('v14-sources',(d.snapshot.sources||[]).join(' · '));
+    }catch(e){set('v14-status','SNAPSHOT ERROR · '+e.message);state.snapshot=null}
+    finally{document.querySelector('.v14').classList.remove('busy')}
+  };
+  $('v14-analyze').onclick=async()=>{
+    if(!state.snapshot){set('v14-analysis','Build a snapshot first.');return}
+    document.querySelector('.v14').classList.add('busy');set('v14-analysis','GEMINI IS INSPECTING THE EVIDENCE…');
+    try{
+      const thesis=document.querySelector('#pitchText')?.value||document.querySelector('#v12-thesis')?.value||'';
+      const evidence=[...document.querySelectorAll('textarea,input')].filter(e=>e.value&&/evidence|claim|source/i.test(e.getAttribute('aria-label')||e.placeholder||'')).map(e=>e.value).slice(0,12);
+      const r=await fetch('/api/research',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({action:'analyze',snapshot:state.snapshot,thesis,evidence})});
+      const d=await r.json();if(!r.ok){ const msg=d.detail?`${d.error||'Analysis failed'} · ${d.detail}`:(d.error||'Analysis failed'); throw new Error(msg); }state.analysis=d.analysis;
+      const modelLabel=d.analysis.modelUsed||'Gemini';
+      set('v14-status',d.analysis.modelFallback ? `ANALYSIS READY · FALLBACK MODEL · ${modelLabel}` : `ANALYSIS READY · ${modelLabel}`);
+      set('v14-analysis',d.analysis.summary||'Analysis complete.');
+      set('v14-report-title','Research observation · '+short(state.snapshot.mint));
+      set('v14-report-id',d.analysis.reportId||'CC-'+Math.random().toString(36).slice(2,8).toUpperCase());
+      set('v14-confidence',(d.analysis.confidence??'—')+'/100');set('v14-dominant',d.analysis.dominantSignal||'—');set('v14-limiting',d.analysis.limitingSignal||'—');
+      set('v14-gaps',(d.analysis.evidenceGaps||[]).length+' gap'+((d.analysis.evidenceGaps||[]).length===1?'':'s'));set('v14-summary',d.analysis.summary||'—');
+      $('v14-questions-list').innerHTML=(d.analysis.researchQuestions||[]).map(x=>'<li>'+String(x).replace(/[<>&]/g,'')+'</li>').join('')||'<li>None supplied.</li>';
+    }catch(e){set('v14-analysis','AI ANALYSIS ERROR · '+e.message)}
+    finally{document.querySelector('.v14').classList.remove('busy')}
+  };
+  $('v14-copy').onclick=async()=>{
+    if(!state.analysis){set('v14-analysis','Run the analysis first.');return}
+    const a=state.analysis,s=state.snapshot;
+    const text='COINCHEM RESEARCH REPORT\\n'+(a.reportId||'CC-REPORT')+'\\nMINT: '+s.mint+'\\nCONFIDENCE: '+a.confidence+'/100\\nDOMINANT: '+a.dominantSignal+'\\nLIMITING: '+a.limitingSignal+'\\n\\n'+a.summary+'\\n\\nEVIDENCE GAPS:\\n'+(a.evidenceGaps||[]).map(x=>'• '+x).join('\\n')+'\\n\\nRESEARCH QUESTIONS:\\n'+(a.researchQuestions||[]).map(x=>'• '+x).join('\\n')+'\\n\\nRESEARCH OBSERVATION · NOT FINANCIAL ADVICE';
+    try{await navigator.clipboard.writeText(text);set('v14-analysis','REPORT COPIED TO CLIPBOARD.')}catch(e){prompt('Copy report:',text)}
+  };
+  $('v14-save').onclick=async()=>{
+    if(!state.analysis||!state.snapshot){set('v14-analysis','Run the analysis first.');return}
+    set('v14-analysis','PUBLISHING SHAREABLE REPORT…');
+    try{
+      const r=await fetch('/api/reaction',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({snapshot:state.snapshot,analysis:state.analysis})});
+      const d=await r.json();if(!r.ok)throw new Error(d.error||'Publish failed');
+      const url=d.url||('/reaction.html?id='+encodeURIComponent(d.id));const a=$('v14-share-link');a.href=url;a.style.display='inline-flex';const cl=$('v14-copy-link');if(cl){cl.dataset.url=new URL(url,location.origin).href;cl.style.display='inline-flex'}const sx=$('v14-share-x');if(sx){const text=encodeURIComponent('CoinChem research observation · '+(state.snapshot.symbol||'token')+' · '+(d.id)+'\nEvidence first. Interpretation second.');sx.href='https://twitter.com/intent/tweet?text='+text+'&url='+encodeURIComponent(new URL(url,location.origin).href);sx.style.display='inline-flex'}const sc=$('v14-share-card');if(sc)sc.style.display='inline-flex';set('v14-analysis','PUBLIC REPORT READY · '+d.id);
+    }catch(e){set('v14-analysis','PUBLISH ERROR · '+e.message)}
+  };
+})();
+</script>
+
+</main>
+
+<div id="cc-toast" class="cc-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+<div id="cc-command" class="cc-command" aria-hidden="true">
+  <div class="cc-command-card" role="dialog" aria-modal="true" aria-labelledby="cc-command-title">
+    <div class="cc-command-head"><span id="cc-command-title">COINCHEM / QUICK ACCESS</span><button type="button" id="cc-command-close" aria-label="Close">×</button></div>
+    <button type="button" data-command-target="#v14research"><b>Analyze a coin</b><small>Jump to live evidence + AI research</small></button>
+    <button type="button" data-command-target="#compare"><b>Compare compounds</b><small>Inspect two public market snapshots</small></button>
+    <button type="button" data-command-target="#evidence-board"><b>Evidence board</b><small>Read recent public observations</small></button>
+    <div class="cc-command-hint">Press <kbd>/</kbd> anytime to open</div>
+  </div>
+</div>
+
+<footer><div class="footer-brand"><img class="footer-logo" src="/assets/coinchem-logo.png" alt="" width="30" height="30"> <b>$COINCHEM</b> — THE CHEMISTRY OF COINS</div><div><a href="#thesis">THESIS</a><a href="#lab">LAB</a><a href="#compare">COMPARE</a><a href="#evidence-board">EVIDENCE</a><a href="#experiment">EXPERIMENT</a><a href="/admin.html">ADMIN</a></div><span>© <span id="year"></span> CHEMISTRY LAB</span></footer>
+<a class="floating-buy buy-cta" href="#experiment"><b></b><span class="fb-full">EXPLORE $COINCHEM</span><span class="fb-short">EXPLORE</span></a>
+
+<script>
+/* V26 — self reaction + persistent mission progress */
+(function(){
+  const status=document.getElementById("selfReactionStatus");
+  const selfBtn=document.getElementById("runSelfReaction");
+  const mintInput=document.getElementById("v14-mint");
+  const loadBtn=document.getElementById("v14-load");
+  const analyzeBtn=document.getElementById("v14-analyze");
+  selfBtn?.addEventListener("click",async()=>{
+    let mint=mintInput?.value.trim()||"";
+    if(!mint){
+      const featuredEl=document.querySelector("#featuredMint");
+      const featured=featuredEl?.dataset?.fullMint || featuredEl?.textContent?.trim();
+      if(featured && /^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(featured)) mint=featured;
+    }
+    if(!mint) mint=prompt("Paste the official $COINCHEM Solana mint address:");
+    if(!mint || !/^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(mint)){
+      if(status)status.textContent="SELF-TEST PAUSED · A VALID SOLANA MINT IS REQUIRED.";
+      return;
+    }
+    if(mintInput){mintInput.value=mint}
+    const thesis=document.querySelector("#pitchText")||document.querySelector("#v12-thesis");
+    if(thesis && !thesis.value) thesis.value="CoinChem is an evidence-first research instrument for internet coins. Test the public evidence, document the reaction, and publish what can be independently checked.";
+    if(status)status.textContent="SELF-REACTION STARTING · BUILDING THE SAME PUBLIC SNAPSHOT USED FOR EVERY OTHER COIN.";
+    document.getElementById("v14research")?.scrollIntoView({behavior:"smooth",block:"start"});
+    setTimeout(async()=>{
+      loadBtn?.click();
+      if(status)status.textContent="SELF-REACTION RUNNING · PUBLIC EVIDENCE → INTERPRETATION.";
+      const observer=setInterval(()=>{
+        const txt=document.getElementById("v14-status")?.textContent||"";
+        if(/SNAPSHOT READY/i.test(txt)){
+          clearInterval(observer);
+          setTimeout(()=>analyzeBtn?.click(),350);
+          if(status)status.textContent="SELF-REACTION ANALYZING · NO SPECIAL TREATMENT.";
+        }else if(/SNAPSHOT ERROR/i.test(txt)){
+          clearInterval(observer); if(status)status.textContent="SELF-REACTION STOPPED · "+txt;
+        }
+      },300);
+      setTimeout(()=>clearInterval(observer),30000);
+    },300);
+  });
+})();
+</script>
+<script src="script.js"></script>
+
+<style>
+/* V26 — Self-Reaction + Culture Lab expansion */
+.self-reaction{background:#0d100e;color:#eee;position:relative;overflow:hidden}
+.self-reaction-shell{max-width:1180px;margin:auto;border:1px solid #2b322c;background:radial-gradient(circle at 78% 42%,rgba(114,169,124,.12),transparent 36%),linear-gradient(135deg,#111611,#0c0f0d);display:grid;grid-template-columns:1.1fr .9fr;min-height:430px}
+.self-reaction-copy{padding:56px clamp(24px,6vw,78px);display:flex;flex-direction:column;justify-content:center}
+.self-reaction-copy h2{font-size:clamp(38px,5vw,68px);line-height:.9;letter-spacing:-.055em;margin:12px 0 18px}
+.self-reaction-copy h2 em{font-style:normal;color:#72efbd}
+.self-reaction-copy p{max-width:590px;color:#a1a89f;font-size:12px;line-height:1.7}
+.self-reaction-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.self-reaction-note{margin-top:18px;font:800 8px "DM Mono",monospace;letter-spacing:.09em;color:#6f796f}
+.self-reaction-specimen{border-left:1px solid #2b322c;display:flex;flex-direction:column;justify-content:space-between;padding:24px}
+.specimen-top{display:flex;justify-content:space-between;font:800 8px "DM Mono",monospace;letter-spacing:.12em;color:#727a72}
+.specimen-top b{color:#72efbd}
+.specimen-orbit{flex:1;display:grid;place-items:center;position:relative;min-height:250px}
+.specimen-orbit strong{font-size:68px;font-weight:400;animation:heroCoreGlow 3s ease-in-out infinite}
+.specimen-orbit small{position:absolute;font:800 8px "DM Mono",monospace;letter-spacing:.16em;text-align:center;color:#889188}
+.orbit-ring{position:absolute;width:190px;height:190px;border:1px solid rgba(114,239,189,.25);border-radius:50%;animation:spinSlow 18s linear infinite}
+.orbit-ring:before,.orbit-ring:after{content:"";position:absolute;width:7px;height:7px;border-radius:50%;background:#72efbd;box-shadow:0 0 18px #72efbd}
+.orbit-ring:before{top:13px;left:35px}.orbit-ring:after{bottom:20px;right:22px}
+.specimen-meta{display:grid;gap:7px;font:8px "DM Mono",monospace;color:#687168}
+.specimen-meta span{display:flex;justify-content:space-between;border-top:1px solid #252b26;padding-top:9px}
+.specimen-meta b{color:#aeb5ac}
+.mission-grid{grid-template-columns:repeat(3,1fr)}
+.mission-card.completed{border-color:#72efbd;background:rgba(114,239,189,.055)}
+.mission-card.completed .mission-btn{color:#72efbd;border-color:#72efbd}
+@media(max-width:800px){.self-reaction-shell{grid-template-columns:1fr}.self-reaction-specimen{border-left:0;border-top:1px solid #2b322c;min-height:330px}.mission-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.self-reaction-copy{padding:38px 22px}.self-reaction-specimen{padding:20px}.mission-grid{grid-template-columns:1fr}.self-reaction-actions .btn{width:100%;justify-content:center}}
+@media(prefers-reduced-motion:reduce){.orbit-ring,.specimen-orbit strong{animation:none}}
+</style>
+</body>
+</html>

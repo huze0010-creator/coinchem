@@ -1,0 +1,16 @@
+{
+  "name": "CoinChem \u2014 The Chemistry of Coins",
+  "short_name": "CoinChem",
+  "description": "Evidence-first research engine for Solana internet coins.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0d0c",
+  "theme_color": "#0b0d0c",
+  "icons": [{"src":"/assets/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"/assets/icon-512.png","sizes":"512x512","type":"image/png"}],
+  "categories": [
+    "finance",
+    "research",
+    "utilities"
+  ],
+  "lang": "en"
+}
