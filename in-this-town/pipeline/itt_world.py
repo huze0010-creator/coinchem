@@ -723,8 +723,8 @@ class Town:
     # ---------------- lighting states
     def set_lamps(self, on_mask):
         for (bm, ld, x), on in zip(self.lamps, on_mask):
-            set_emission(bm, 9.0 if on else 0.0)
-            ld.energy = 5200 if on else 0
+            set_emission(bm, 40.0 if on else 0.0)
+            ld.energy = 16000 if on else 0
 
 
 def setup_world(mode):
