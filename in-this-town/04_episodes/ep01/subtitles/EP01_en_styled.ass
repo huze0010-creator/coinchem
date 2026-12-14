@@ -1,0 +1,38 @@
+[Script Info]
+Title: IN THIS TOWN - EP01 Seven and a Half
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Dialogue,Inter ExtraBold,62,&H00FFFFFF,&H00FFFFFF,&H00101010,&H90000000,-1,0,0,0,100,100,0,0,1,5,2,2,90,90,560,1
+Style: Radio,Inter ExtraBold,62,&H00FFFFFF,&H00FFFFFF,&H00101010,&H90000000,-1,-1,0,0,100,100,0,0,1,5,2,2,90,90,560,1
+Style: Slate,Special Elite,46,&H00E8F4F6,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,2,0,1,2,0,8,80,80,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:14.40,0:00:17.72,Dialogue,THEO,0,0,0,,{\c&H008BE38B&}—and I'm telling you, the\Ncafeteria pizza is legally a cracker.
+Dialogue: 0,0:00:17.75,0:00:18.57,Dialogue,MINA,0,0,0,,{\c&H004AD8FF&}Theo.
+Dialogue: 0,0:00:18.60,0:00:20.06,Dialogue,THEO,0,0,0,,{\c&H008BE38B&}Okay. A sad cracker.
+Dialogue: 0,0:00:20.95,0:00:22.19,Dialogue,MINA,0,0,0,,{\c&H004AD8FF&}Count the houses.
+Dialogue: 0,0:00:22.70,0:00:25.38,Dialogue,THEO,0,0,0,,{\c&H008BE38B&}One, two, three... eight.\NWow. Riveting.
+Dialogue: 0,0:00:26.25,0:00:28.60,Dialogue,MINA,0,0,0,,{\c&H004AD8FF&}Seven... then this one.\NThen eight.
+Dialogue: 0,0:00:32.05,0:00:34.11,Dialogue,THEO,0,0,0,,{\c&H008BE38B&}That's... always been\Nthere. Right?
+Dialogue: 0,0:00:34.65,0:00:38.51,Dialogue,MINA,0,0,0,,{\c&H004AD8FF&}I've walked this street every day for\Nsix years. It has never been there.
+Dialogue: 0,0:00:42.00,0:00:43.80,Dialogue,MINA,0,0,0,,{\c&H004AD8FF&}Mr. Pike! Who lives there?
+Dialogue: 0,0:00:43.90,0:00:46.07,Dialogue,PIKE,0,0,0,,{\c&H00FFC79C&}Nobody you'd want to meet.
+Dialogue: 0,0:00:46.10,0:00:47.93,Dialogue,PIKE,0,0,0,,{\c&H00FFC79C&}Off to school now.
+Dialogue: 0,0:00:48.13,0:00:50.60,Dialogue,THEO,0,0,0,,{\c&H008BE38B&}Cool. Totally normal. Very\Nnormal mailman.
+Dialogue: 0,0:00:51.13,0:00:53.37,Dialogue,THEO,0,0,0,,{\c&H008BE38B&}Mina, you can't just open\Npeople's mail—
+Dialogue: 0,0:00:56.83,0:00:58.31,Dialogue,THEO,0,0,0,,{\c&H008BE38B&}Why does it have your name\Non it?
+Dialogue: 0,0:01:07.63,0:01:09.25,Dialogue,MINA,0,0,0,,{\c&H004AD8FF&}That's... my handwriting.
+Dialogue: 0,0:01:10.13,0:01:12.44,Dialogue,THEO,0,0,0,,{\c&H008BE38B&}Okay. Okay. We're leaving.\NWe are LEAVING.
+Dialogue: 0,0:01:13.73,0:01:15.80,Dialogue,PIKE,0,0,0,,{\c&H00FFC79C&}She's noticed again.
+Dialogue: 0,0:01:15.83,0:01:17.87,Radio,RADIO,0,0,0,,{\c&H00FFC79C&}How many times is that\Nnow?
+Dialogue: 0,0:01:18.23,0:01:19.63,Dialogue,PIKE,0,0,0,,{\c&H00FFC79C&}Fourteen.
+Dialogue: 1,0:00:00.20,0:00:05.20,Slate,,0,0,0,,WRENFIELD  ·  3:03 AM
+Dialogue: 1,0:00:11.10,0:00:14.00,Slate,,0,0,0,,7:58 AM
+Dialogue: 1,0:01:13.43,0:01:15.63,Slate,,0,0,0,,MEANWHILE  ·  END OF LARKSPUR LANE

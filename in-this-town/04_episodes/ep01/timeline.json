@@ -1,0 +1,652 @@
+{
+ "episode": {
+  "number": 1,
+  "code": "EP01",
+  "title": "Seven and a Half",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920
+ },
+ "duration": 86.8333,
+ "total_frames": 2605,
+ "shots": [
+  {
+   "id": "S01",
+   "set": "night",
+   "dur": 3.2,
+   "desc": "HOOK. Low angle, clock tower at night. Minute hand clicks to 3:03. One dull bell.",
+   "sfx": [
+    [
+     "clock_tick",
+     0.4
+    ],
+    [
+     "clock_tick",
+     1.0
+    ],
+    [
+     "clock_clunk",
+     1.5
+    ],
+    [
+     "bell_wrong",
+     1.55
+    ]
+   ],
+   "start": 0.0,
+   "frame_start": 0,
+   "frames": 96
+  },
+  {
+   "id": "S02",
+   "set": "night",
+   "dur": 5.2,
+   "desc": "Larkspur Lane, wide. Streetlights die one by one toward camera. In the dark, a narrow house rises from the ground between No.7 and No.8.",
+   "sfx": [
+    [
+     "light_pop",
+     0.5
+    ],
+    [
+     "light_pop",
+     0.95
+    ],
+    [
+     "light_pop",
+     1.4
+    ],
+    [
+     "light_pop",
+     1.85
+    ],
+    [
+     "rumble",
+     2.1
+    ],
+    [
+     "riser",
+     3.2
+    ]
+   ],
+   "start": 3.2,
+   "frame_start": 96,
+   "frames": 156
+  },
+  {
+   "id": "S03",
+   "set": "card",
+   "dur": 2.4,
+   "desc": "Title card: IN THIS TOWN (glitch in).",
+   "sfx": [
+    [
+     "title_hit",
+     0.0
+    ]
+   ],
+   "start": 8.4,
+   "frame_start": 252,
+   "frames": 72
+  },
+  {
+   "id": "S04",
+   "set": "day",
+   "dur": 3.4,
+   "desc": "Morning. Push-in on the town sign: WELCOME TO WRENFIELD \u2014 Nothing Ever Changes Here.",
+   "sfx": [
+    [
+     "birds",
+     0.0
+    ]
+   ],
+   "start": 10.8,
+   "frame_start": 324,
+   "frames": 102
+  },
+  {
+   "id": "S05",
+   "set": "day",
+   "dur": 4.3,
+   "desc": "Side tracking shot. Mina and Theo walk along Larkspur Lane. Mina stops dead.",
+   "lines": [
+    [
+     "theo_pizza",
+     0.2
+    ],
+    [
+     "mina_theo",
+     3.55
+    ]
+   ],
+   "start": 14.2,
+   "frame_start": 426,
+   "frames": 129
+  },
+  {
+   "id": "S06",
+   "set": "day",
+   "dur": 2.2,
+   "desc": "Two-shot: Theo turns back, shrugs.",
+   "lines": [
+    [
+     "theo_sad",
+     0.1
+    ]
+   ],
+   "start": 18.5,
+   "frame_start": 555,
+   "frames": 66
+  },
+  {
+   "id": "S07",
+   "set": "day",
+   "dur": 1.8,
+   "desc": "Close-up Mina, eyes fixed on the houses.",
+   "lines": [
+    [
+     "mina_count",
+     0.25
+    ]
+   ],
+   "start": 20.7,
+   "frame_start": 621,
+   "frames": 54
+  },
+  {
+   "id": "S08",
+   "set": "day",
+   "dur": 3.6,
+   "desc": "Over-the-shoulder from behind the kids; camera pans along the house fronts as Theo counts.",
+   "lines": [
+    [
+     "theo_count",
+     0.2
+    ]
+   ],
+   "start": 22.5,
+   "frame_start": 675,
+   "frames": 108
+  },
+  {
+   "id": "S09",
+   "set": "day",
+   "dur": 2.8,
+   "desc": "Medium on Mina. She points: Seven... this one... eight.",
+   "lines": [
+    [
+     "mina_seven",
+     0.15
+    ]
+   ],
+   "start": 26.1,
+   "frame_start": 783,
+   "frames": 84
+  },
+  {
+   "id": "S10",
+   "set": "day",
+   "dur": 3.0,
+   "desc": "REVEAL. Slow low-angle push-in on the narrow faded-blue house. Door plaque: 7\u00bd.",
+   "sfx": [
+    [
+     "sting_low",
+     0.1
+    ]
+   ],
+   "start": 28.9,
+   "frame_start": 867,
+   "frames": 90
+  },
+  {
+   "id": "S11",
+   "set": "day",
+   "dur": 2.6,
+   "desc": "Close-up Theo, unsure.",
+   "lines": [
+    [
+     "theo_always",
+     0.15
+    ]
+   ],
+   "start": 31.9,
+   "frame_start": 957,
+   "frames": 78
+  },
+  {
+   "id": "S12",
+   "set": "day",
+   "dur": 4.6,
+   "desc": "Close-up Mina, quiet certainty.",
+   "lines": [
+    [
+     "mina_never",
+     0.15
+    ]
+   ],
+   "start": 34.5,
+   "frame_start": 1035,
+   "frames": 138
+  },
+  {
+   "id": "S13",
+   "set": "day",
+   "dur": 4.6,
+   "desc": "Wide. Mr. Pike walks in, drops a letter into the 7\u00bd mailbox without looking at the house. Mina calls out.",
+   "lines": [
+    [
+     "mina_pike",
+     2.9
+    ]
+   ],
+   "sfx": [
+    [
+     "mailbox",
+     2.7
+    ]
+   ],
+   "start": 39.1,
+   "frame_start": 1173,
+   "frames": 138
+  },
+  {
+   "id": "S14",
+   "set": "day",
+   "dur": 4.133333333333334,
+   "desc": "Close on Pike, back to the kids. He answers without turning... then turns, smile far too wide.",
+   "lines": [
+    [
+     "pike_nobody",
+     0.2
+    ],
+    [
+     "pike_school",
+     2.4
+    ]
+   ],
+   "sfx": [
+    [
+     "sting_soft",
+     2.2
+    ]
+   ],
+   "start": 43.7,
+   "frame_start": 1311,
+   "frames": 124
+  },
+  {
+   "id": "S15",
+   "set": "day",
+   "dur": 3.0,
+   "desc": "Two-shot, kids watch Pike walk away.",
+   "lines": [
+    [
+     "theo_normal",
+     0.3
+    ]
+   ],
+   "start": 47.8333,
+   "frame_start": 1435,
+   "frames": 90
+  },
+  {
+   "id": "S16",
+   "set": "day",
+   "dur": 3.4,
+   "desc": "Mina marches to the mailbox and pulls it open. Theo protests.",
+   "lines": [
+    [
+     "theo_mail",
+     0.3
+    ]
+   ],
+   "sfx": [
+    [
+     "mailbox_open",
+     2.3
+    ]
+   ],
+   "start": 50.8333,
+   "frame_start": 1525,
+   "frames": 102
+  },
+  {
+   "id": "S17",
+   "set": "day",
+   "dur": 2.4,
+   "desc": "INSERT. The envelope: Mina Okafor, 7\u00bd Larkspur Lane.",
+   "sfx": [
+    [
+     "paper",
+     0.1
+    ],
+    [
+     "sting_soft",
+     0.3
+    ]
+   ],
+   "start": 54.2333,
+   "frame_start": 1627,
+   "frames": 72
+  },
+  {
+   "id": "S18",
+   "set": "day",
+   "dur": 2.4,
+   "desc": "Close-up Theo over Mina's shoulder.",
+   "lines": [
+    [
+     "theo_name",
+     0.2
+    ]
+   ],
+   "start": 56.6333,
+   "frame_start": 1699,
+   "frames": 72
+  },
+  {
+   "id": "S19",
+   "set": "day",
+   "dur": 3.2,
+   "desc": "The porch light SNAPS on. The door creaks open a few inches onto darkness.",
+   "sfx": [
+    [
+     "light_on",
+     0.4
+    ],
+    [
+     "door_creak",
+     1.1
+    ]
+   ],
+   "start": 59.0333,
+   "frame_start": 1771,
+   "frames": 96
+  },
+  {
+   "id": "S20",
+   "set": "day",
+   "dur": 2.2,
+   "desc": "Both kids frozen. Mina tears the envelope open.",
+   "sfx": [
+    [
+     "paper_tear",
+     0.9
+    ]
+   ],
+   "start": 62.2333,
+   "frame_start": 1867,
+   "frames": 66
+  },
+  {
+   "id": "S21",
+   "set": "day",
+   "dur": 3.0,
+   "desc": "INSERT. The note: STOP COUNTING. You did this last time too. \u2014 M",
+   "sfx": [
+    [
+     "sting_hit",
+     0.2
+    ]
+   ],
+   "start": 64.4333,
+   "frame_start": 1933,
+   "frames": 90
+  },
+  {
+   "id": "S22",
+   "set": "day",
+   "dur": 2.6,
+   "desc": "Close-up Mina, horrified.",
+   "lines": [
+    [
+     "mina_hand",
+     0.2
+    ]
+   ],
+   "start": 67.4333,
+   "frame_start": 2023,
+   "frames": 78
+  },
+  {
+   "id": "S23",
+   "set": "day",
+   "dur": 3.2,
+   "desc": "Theo grabs her arm, pulls her away. Behind them the door SLAMS and the light dies.",
+   "lines": [
+    [
+     "theo_leave",
+     0.1
+    ]
+   ],
+   "sfx": [
+    [
+     "door_slam",
+     2.4
+    ]
+   ],
+   "start": 70.0333,
+   "frame_start": 2101,
+   "frames": 96
+  },
+  {
+   "id": "S24",
+   "set": "day",
+   "dur": 6.6,
+   "desc": "Around the corner. Pike by his mail truck, walkie-talkie raised.",
+   "lines": [
+    [
+     "pike_again",
+     0.5
+    ],
+    [
+     "radio_times",
+     2.6
+    ],
+    [
+     "pike_14",
+     5.0
+    ]
+   ],
+   "sfx": [
+    [
+     "radio_click",
+     0.3
+    ],
+    [
+     "radio_click",
+     2.4
+    ],
+    [
+     "radio_click",
+     4.4
+    ]
+   ],
+   "start": 73.2333,
+   "frame_start": 2197,
+   "frames": 198
+  },
+  {
+   "id": "S25",
+   "set": "day",
+   "dur": 3.4,
+   "desc": "Clock tower in broad daylight. Its hands read 3:03. Push in. One bell. Smash to black.",
+   "sfx": [
+    [
+     "bell_wrong",
+     1.4
+    ]
+   ],
+   "start": 79.8333,
+   "frame_start": 2395,
+   "frames": 102
+  },
+  {
+   "id": "S26",
+   "set": "card",
+   "dur": 3.6,
+   "desc": "End card: IN THIS TOWN \u2014 Next: Episode 02 \"The Fourteenth Time\".",
+   "sfx": [
+    [
+     "end_hit",
+     0.0
+    ]
+   ],
+   "start": 83.2333,
+   "frame_start": 2497,
+   "frames": 108
+  }
+ ],
+ "lines": [
+  {
+   "line": "theo_pizza",
+   "speaker": "theo",
+   "text": "\u2014and I'm telling you, the cafeteria pizza is legally a cracker.",
+   "start": 14.4,
+   "end": 17.6339,
+   "shot": "S05"
+  },
+  {
+   "line": "mina_theo",
+   "speaker": "mina",
+   "text": "Theo.",
+   "start": 17.75,
+   "end": 18.2402,
+   "shot": "S05"
+  },
+  {
+   "line": "theo_sad",
+   "speaker": "theo",
+   "text": "Okay. A sad cracker.",
+   "start": 18.6,
+   "end": 19.7051,
+   "shot": "S06"
+  },
+  {
+   "line": "mina_count",
+   "speaker": "mina",
+   "text": "Count the houses.",
+   "start": 20.95,
+   "end": 21.8435,
+   "shot": "S07"
+  },
+  {
+   "line": "theo_count",
+   "speaker": "theo",
+   "text": "One, two, three... eight. Wow. Riveting.",
+   "start": 22.7,
+   "end": 25.0269,
+   "shot": "S08"
+  },
+  {
+   "line": "mina_seven",
+   "speaker": "mina",
+   "text": "Seven... then this one. Then eight.",
+   "start": 26.25,
+   "end": 28.252,
+   "shot": "S09"
+  },
+  {
+   "line": "theo_always",
+   "speaker": "theo",
+   "text": "That's... always been there. Right?",
+   "start": 32.05,
+   "end": 33.7608,
+   "shot": "S11"
+  },
+  {
+   "line": "mina_never",
+   "speaker": "mina",
+   "text": "I've walked this street every day for six years. It has never been there.",
+   "start": 34.65,
+   "end": 38.1593,
+   "shot": "S12"
+  },
+  {
+   "line": "mina_pike",
+   "speaker": "mina",
+   "text": "Mr. Pike! Who lives there?",
+   "start": 42.0,
+   "end": 43.4474,
+   "shot": "S13"
+  },
+  {
+   "line": "pike_nobody",
+   "speaker": "pike",
+   "text": "Nobody you'd want to meet.",
+   "start": 43.9,
+   "end": 45.9008,
+   "shot": "S14"
+  },
+  {
+   "line": "pike_school",
+   "speaker": "pike",
+   "text": "Off to school now.",
+   "start": 46.1,
+   "end": 47.5792,
+   "shot": "S14"
+  },
+  {
+   "line": "theo_normal",
+   "speaker": "theo",
+   "text": "Cool. Totally normal. Very normal mailman.",
+   "start": 48.1333,
+   "end": 50.2537,
+   "shot": "S15"
+  },
+  {
+   "line": "theo_mail",
+   "speaker": "theo",
+   "text": "Mina, you can't just open people's mail\u2014",
+   "start": 51.1333,
+   "end": 53.017,
+   "shot": "S16"
+  },
+  {
+   "line": "theo_name",
+   "speaker": "theo",
+   "text": "Why does it have your name on it?",
+   "start": 56.8333,
+   "end": 57.9581,
+   "shot": "S18"
+  },
+  {
+   "line": "mina_hand",
+   "speaker": "mina",
+   "text": "That's... my handwriting.",
+   "start": 67.6333,
+   "end": 68.9006,
+   "shot": "S22"
+  },
+  {
+   "line": "theo_leave",
+   "speaker": "theo",
+   "text": "Okay. Okay. We're leaving. We are LEAVING.",
+   "start": 70.1333,
+   "end": 72.0889,
+   "shot": "S23"
+  },
+  {
+   "line": "pike_again",
+   "speaker": "pike",
+   "text": "She's noticed again.",
+   "start": 73.7333,
+   "end": 75.5623,
+   "shot": "S24"
+  },
+  {
+   "line": "radio_times",
+   "speaker": "radio",
+   "text": "How many times is that now?",
+   "start": 75.8333,
+   "end": 77.5236,
+   "shot": "S24"
+  },
+  {
+   "line": "pike_14",
+   "speaker": "pike",
+   "text": "Fourteen.",
+   "start": 78.2333,
+   "end": 79.2834,
+   "shot": "S24"
+  }
+ ]
+}
