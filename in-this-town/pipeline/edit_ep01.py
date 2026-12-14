@@ -91,10 +91,10 @@ def card_frames(sid, kind):
 
 # ------------------------------------------------------------------ grade
 GRADE = {
-    "night": "eq=contrast=1.08:saturation=0.85:brightness=-0.01,colorbalance=bs=0.10:bm=0.05:rh=-0.04",
-    "day": "eq=contrast=1.06:saturation=1.12:gamma=0.98,colorbalance=rs=-0.02:bs=0.03:rh=0.03:bh=-0.03",
+    "night": "eq=contrast=1.06:saturation=0.9:brightness=0.02:gamma=1.08,colorbalance=bs=0.06:bm=0.03",
+    "day": "eq=contrast=1.04:saturation=1.08,colorbalance=rh=0.015:bs=0.015",
     # the house wakes up: colder, flatter
-    "tense": "eq=contrast=1.10:saturation=0.86:gamma=0.97,colorbalance=bs=0.06:bm=0.03:rh=-0.02",
+    "tense": "eq=contrast=1.07:saturation=0.88,colorbalance=bs=0.04:bm=0.02",
     "card": "null",
 }
 TENSE = {"S17", "S18", "S19", "S20", "S21", "S22", "S23", "S24", "S25"}
@@ -109,7 +109,7 @@ def shot_clip(s):
     chain = []
     if s["set"] != "card":
         chain += [f"scale={W}:{H}:flags=lanczos", "unsharp=5:5:0.6:5:5:0.0", GRADE[g],
-                  "vignette=angle=PI/4.6", "noise=alls=5:allf=t"]
+                  "vignette=angle=PI/11", "noise=alls=4:allf=t"]
     else:
         chain += ["noise=alls=7:allf=t"]
     if sid == "S25":  # smash to black on the bell
